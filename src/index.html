@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saltgrass Studio | Calm, fast websites for small teams (demo)</title>
+  <meta name="description" content="Saltgrass Studio is a fictional design studio used to demo a Cloudflare Pages deployment pipeline.">
+  <link rel="canonical" href="%SITE_URL%/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <meta property="og:title" content="Saltgrass Studio (demo site)">
+  <meta property="og:description" content="A fictional studio site that shows a build, check and deploy pipeline on Cloudflare Pages.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="%SITE_URL%/">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="/">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#e8a87c"/><path d="M6 24 C12 10 20 10 26 24" stroke="#2f4858" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+      Saltgrass Studio
+    </a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <p class="eyebrow">Fictional demo business</p>
+      <h1>Calm, fast websites for small teams.</h1>
+      <p class="lead">This page is a sample site. It exists to show how a static site goes from a git push to a live Cloudflare Pages deployment, with checks, security headers and preview links along the way.</p>
+      <p><a class="button" href="#contact">Say hello</a> <a class="button ghost" href="#process">See the pipeline</a></p>
+    </section>
+
+    <section id="services">
+      <h2>What the studio "offers"</h2>
+      <div class="cards">
+        <article><h3>Brand sites</h3><p>One-page and five-page sites that load quickly and read well on a phone.</p></article>
+        <article><h3>Landing pages</h3><p>Focused pages for a launch, an event or a newsletter.</p></article>
+        <article><h3>Care plans</h3><p>Small monthly updates, content swaps and uptime checks.</p></article>
+      </div>
+    </section>
+
+    <section id="process">
+      <h2>How this site gets published</h2>
+      <ol class="steps">
+        <li><strong>Push:</strong> a change lands on a branch.</li>
+        <li><strong>Check:</strong> CI validates the HTML, links and security headers.</li>
+        <li><strong>Preview:</strong> pull requests get their own preview URL.</li>
+        <li><strong>Publish:</strong> merging to <code>main</code> deploys to production.</li>
+      </ol>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>This is a demo, so the address below does not go anywhere real: <a href="mailto:hello@saltgrass.example">hello@saltgrass.example</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Saltgrass Studio is a made-up business. No clients, testimonials or prices on this page are real. Source: <a href="https://github.com/seemefaceless/cloudflare-pages-deploy-demo" rel="noopener">github.com/seemefaceless/cloudflare-pages-deploy-demo</a></p>
+  </footer>
+</body>
+</html>

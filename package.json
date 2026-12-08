@@ -1,0 +1,16 @@
+{
+  "name": "cloudflare-pages-deploy-demo",
+  "version": "1.0.0",
+  "description": "Demo: a static site with a CI pipeline that builds, checks and deploys to Cloudflare Pages (fictional business).",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "check": "node scripts/check.mjs src",
+    "build": "node scripts/build.mjs",
+    "check:dist": "node scripts/check.mjs dist",
+    "test": "npm run check && npm run build && npm run check:dist",
+    "preview": "node scripts/serve.mjs dist"
+  }
+}
